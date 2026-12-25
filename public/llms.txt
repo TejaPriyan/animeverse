@@ -1,0 +1,7 @@
+# ANIMEVERSE — Cozy 2D Browser Anime RPG Adventure
+
+> A cozy 5-region 2D browser anime RPG built with Phaser 3, React, TypeScript, and Vite featuring branching quests, 6 mini-games, crafting, 3-room home customization, garden planting, procedural Web Audio, and 3-slot localStorage + IndexedDB saves.
+
+- Live URL: https://tejapriyan-animeverse.vercel.app/
+- Repository: https://github.com/TejaPriyan/animeverse
+- Author: Teja Priyan (https://github.com/TejaPriyan)
